@@ -42,23 +42,24 @@ footer a { color: var(--parchment-dim); }
 
 <main>
 <article lang="de">
-  <h1>Datenschutzerklärung – Castellum: Rome Tower Defense</h1>
+  <h1>Datenschutz&shy;erklärung – Castellum: Rome Tower Defense</h1>
   <h2>1. Verantwortlicher</h2>
-  <p>Matthias Rudin (Privatperson), Schweiz, E-Mail: matthias.rudin@live.com. (Ob zusätzlich ein Impressum nötig ist, entscheidet der Verantwortliche selbst.)</p>
+  <p>Matthias Rudin (Privatperson), Schweiz · <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a></p>
   <h2>2. Worum es geht</h2>
-  <p>«Castellum: Rome Tower Defense» ist ein Einzelspieler-Spiel. Die Beta wird über TestFlight (Apple) und den geschlossenen Test von Google Play (Beitritt für alle offen) verteilt. Das Spiel enthält <strong>keine Werbung, kein Tracking, keine Analyse-Software von Drittanbietern und kein Benutzerkonto</strong>. Es fragt keine Berechtigungen ab (Kamera, Mikrofon, Standort, Kontakte, Fotos).</p>
-  <h2>3. Daten, die nur auf deinem Gerät bleiben</h2>
-  <p>Spielstand, Einstellungen und – falls du «Testprotokoll» einschaltest – Protokolle deiner Missionsversuche liegen ausschliesslich lokal in der App. Ohne weitere Einwilligung (Abschnitt 4) verlassen sie das Gerät nicht.</p>
+  <p>«Castellum: Rome Tower Defense» spielst du allein. Die iPhone-Beta läuft über Apples TestFlight. In der Einladung heisst das Spiel noch «Limes: Rome Tower Defense». Eine Android-Version ist geplant. Das Spiel enthält <strong>keine Werbung, kein Tracking und keine Analysesoftware von Drittanbietern</strong>. Du brauchst kein Konto im Spiel. Das Spiel fordert keinen Zugriff auf Kamera, Mikrofon, Standort, Kontakte oder Fotos an.</p>
+  <h2>3. Lokale Speicherung</h2>
+  <p>Das Spiel speichert deinen Spielstand und deine Einstellungen auf deinem Gerät. Aktivierst du in den Optionen «Testprotokoll», zeichnet es dort auch deine Missionsversuche auf. Du kannst die Aufzeichnung nutzen, ohne Protokolle zu senden. Für TestFlight gelten zusätzlich die Hinweise in Abschnitt 6.</p>
   <h2>4. Testprotokolle an den Entwickler (nur mit Einwilligung)</h2>
-  <p>Nur wenn du in den Optionen <strong>beide</strong> Schalter «Testprotokoll» und «Protokolle an Entwickler senden» einschaltest:</p>
+  <p>Das Spiel sendet Protokolle nur, wenn du in den Optionen <strong>beide</strong> Schalter aktivierst. Schalte zuerst «Testprotokoll» ein und dann «Protokolle an Entwickler senden». Damit gibst du auch bereits gespeicherte, noch nicht gesendete Protokolle frei.</p>
   <ul>
-    <li><strong>Was:</strong> je Missionsversuch eine Protokolldatei: Mission, Schwierigkeit, Ausgang (Sieg, Niederlage, abgebrochen), Wellen, Goldverlauf, Spielzeit, gebaute Türme mit Ort auf der Karte, deine Spielaktionen mit Zeitpunkt (z. B. bauen, aufwerten, Welle starten, Pause). Dazu deine <strong>Tester-ID</strong> (zufällige 16 Zeichen, einmal je Gerät erzeugt, nicht mit Name, Apple-ID oder Gerätekennung verknüpft) und, <strong>freiwillig</strong>, ein von dir gewähltes <strong>Kürzel</strong> (höchstens 16 Zeichen). Keine Gerätedaten, kein Standort, keine Werbe-ID, keine Kontakte.</li>
-    <li><strong>Wohin:</strong> an einen Server des Entwicklers bei Cloudflare (Cloudflare Worker, Speicher Cloudflare R2). Bereits aufgezeichnete Protokolle werden beim Einschalten nachgesendet.</li>
-    <li><strong>Wozu:</strong> Spielbalance und Schwierigkeit der Missionen verbessern (Auswertung durch den Entwickler). Keine Weitergabe an Dritte, keine Profilbildung über das Spiel hinaus.</li>
+    <li>Für jeden Missionsversuch enthält das Protokoll die Plattform (z. B. iOS), die Kennung der Spielversion, Kampagne, Mission, Schwierigkeit, Ergebnis, Angriffswellen, Goldverlauf, Spielzeit, Turmpositionen auf der Karte und Spielaktionen mit Zeitpunkt, etwa Bauen, Aufwerten und Pausieren. Es enthält weder deinen Standort noch eine Werbe-ID oder Kontakte.</li>
+    <li>Beim ersten Einschalten des Versands erzeugt das Spiel eine zufällige <strong>Tester-ID</strong> aus 16 Zeichen. Unter dieser ID speichere ich die Protokolle. Die ID ist unabhängig von deinem Apple Account und deiner Gerätekennung.</li>
+    <li>Im Feld «Kürzel oder E-Mail (freiwillig)» kannst du bis zu <strong>100 Zeichen</strong> eingeben. Das Spiel speichert die Angabe in den Protokollen, die es mit diesem Eintrag aufzeichnet. Eine E-Mail-Adresse oder ein erkennbares Kürzel kann dich identifizieren. Du kannst das Feld leer lassen.</li>
+    <li>Die Protokolle gehen über einen Cloudflare Worker an meinen Speicher bei Cloudflare R2. Abschnitt 5 beschreibt, wie Cloudflare die Daten verarbeitet.</li>
+    <li>Ich werte die Protokolle aus, um Spielbalance und Schwierigkeitsgrad zu verbessern. Ich erstelle keine Profile über das Spiel hinaus und gebe die Protokolle ausserhalb der beschriebenen Verarbeitung nicht weiter.</li>
     <li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 31 Abs. 1 DSG).</li>
-    <li><strong>Widerruf:</strong> Schalter ausschalten; das Senden endet sofort für künftige Protokolle. Bereits gesendete bleiben bis zur Löschung (unten).</li>
-    <li><strong>Löschung:</strong> Schreibe an matthias.rudin@live.com und nenne deine <strong>Tester-ID</strong> (steht in den Optionen unter «Testprotokoll»). Ich lösche alle Protokolle mit dieser ID innerhalb von 30 Tagen. Ohne Löschbitte bleiben Protokolle bis drei Monate nach Ende der Beta gespeichert und werden dann gelöscht. Das Löschen geschieht von Hand im Speicher (der Server löscht nicht selbst).</li>
-    <li><strong>Hinweis zur Tester-ID:</strong> Da die ID zufällig ist und kein Name verknüpft wird, kann ich ein Protokoll nur dann einer Person zuordnen, wenn sie mir ihre ID nennt oder ihr Kürzel ihre Identität verrät. Wähle kein Kürzel, das dich identifiziert, wenn du das nicht möchtest.</li>
+    <li>Du kannst deine Einwilligung jederzeit widerrufen. Schalte dazu «Protokolle an Entwickler senden» aus. Das Spiel startet dann keine weiteren Übertragungen. Bereits gesendete Protokolle bleiben bis zur Löschung gespeichert.</li>
+    <li>Für die Löschung schreibe mir an <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a> und nenne deine <strong>Tester-ID</strong> aus den Optionen unter «Testprotokoll». Ich lösche alle Protokolle mit dieser ID innerhalb von 30 Tagen. Ohne Anfrage lösche ich die Protokolle drei Monate nach Ende der Beta von Hand.</li>
   </ul>
   <h2>5. Was Cloudflare serverseitig verarbeitet</h2>
   <p>Das Senden läuft über Cloudflare (Cloudflare, Inc., USA, mit Gesellschaften in der EU/UK). Der Entwickler hat damit <strong>keine eigene Netzwerk-Infrastruktur</strong>. Nach der Dokumentation und den Datenschutzhinweisen von Cloudflare (Abrufdatum 03.11.2026):</p>
@@ -69,41 +70,41 @@ footer a { color: var(--parchment-dim); }
     <li><strong>Übermittlung in Drittländer:</strong> Cloudflare stützt Übermittlungen aus EWR, der Schweiz und dem Vereinigten Königreich in die USA auf die Zertifizierungen unter dem Data Privacy Framework und, falls ungültig, Standardvertragsklauseln (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>; <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Customer DPA</a>, Ziff. 6.2). Der Auftragsverarbeitungsvertrag (DPA) ist nach Abschnitt 6.1 des <a href="https://www.cloudflare.com/terms/">Self-Serve Subscription Agreement</a> Bestandteil des Vertrags mit Cloudflare.</li>
     <li>Cloudflare verarbeitet eigene Verkehrsdaten zudem in eigener Verantwortung nach der Cloudflare Privacy Policy.</li>
   </ul>
-  <h2>6. TestFlight und Google Play</h2>
+  <h2>6. TestFlight und Feedback</h2>
   <ul>
-    <li><strong>TestFlight/App Store Connect (Apple):</strong> Für die Verteilung verarbeitet Apple Daten wie Apple-ID bzw. E-Mail, Geräte- und Installationsdaten, Nutzungs- und Absturzberichte nach eigener Datenschutzerklärung (apple.com/legal/privacy). Absturzberichte, die du an Apple freigibst, kann der Entwickler einsehen. Der Entwickler sieht dort Tester-Name, E-Mail, Testzeit, Gerätemodell, Betriebssystem und Sitzungs-/Absturzzahlen, je nach deinen Einstellungen.</li>
-    <li><strong>Google Play (geschlossener Test):</strong> Google verarbeitet Konto-, Geräte- und Installationsdaten nach der Datenschutzerklärung von Google; der Entwickler sieht in der Play Console aggregierte Statistiken und Absturzberichte (ANR/Crashes), sofern du die Weitergabe in Android erlaubst. Möglich ist Feedback an den Entwickler über Play (freiwillig).</li>
-    <li><strong>Google-Gruppe «limes-beta» (Android):</strong> Für die Freischaltung zum Test trittst du der Google-Gruppe limes-beta bei (Google Groups, Google LLC). Als Gruppeninhaber sieht der Entwickler deine E-Mail-Adresse und den Namen deines Google-Kontos und nutzt sie nur für die Freischaltung zum Test. Trittst du aus der Gruppe aus, wird deine Adresse aus der Mitgliederliste entfernt und die Freischaltung endet.</li>
-    <li>Feedback per E-Mail an matthias.rudin@live.com verarbeitet deine E-Mail-Adresse und den Inhalt, bis die Anfrage erledigt ist.</li>
+    <li>Apple erhebt bei der Nutzung von TestFlight automatisch Nutzungsdaten und Absturzberichte und teilt sie mit mir. Dazu können Gerätemodell, Betriebssystem, Installationen und Sitzungen gehören. Das geschieht unabhängig von den Schaltern für das Testprotokoll im Spiel.</li>
+    <li>Wenn du nur über den öffentlichen Link beitrittst, zeigt mir TestFlight in der Testerliste weder deinen Namen noch deine E-Mail-Adresse. Feedback, das du über TestFlight einreichst, leitet Apple an mich weiter. Details findest du bei Apple unter <a href="https://www.apple.com/legal/privacy/data/de/test-flight/">TestFlight und Datenschutz</a>.</li>
+    <li>Wenn du mir direkt eine E-Mail schickst, verarbeite ich deine E-Mail-Adresse und deine Nachricht, bis deine Anfrage erledigt ist.</li>
   </ul>
   <h2>7. Was nicht geschieht</h2>
   <p>Keine Werbung, keine Werbe-ID, kein Tracking, keine Verknüpfung mit anderen Apps oder Webseiten, keine Weitergabe von Daten zu Werbezwecken, kein Verkauf. Die App enthält keine Bezahlung in der Beta.</p>
   <h2>8. Kinder</h2>
   <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren; Testprotokolle sollen nur mit Einwilligung der Erziehungsberechtigten gesendet werden.</p>
   <h2>9. Deine Rechte</h2>
-  <p>Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragung; Widerruf der Einwilligung mit Wirkung für die Zukunft; Beschwerde bei einer Aufsichtsbehörde (in der Schweiz der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte, EDÖB; in der EU die Aufsichtsbehörde deines Wohnsitzlandes). Anfragen an matthias.rudin@live.com, mit deiner Tester-ID, sonst kann ich Protokolle nicht zuordnen.</p>
+  <p>Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragung; Widerruf der Einwilligung mit Wirkung für die Zukunft; Beschwerde bei einer Aufsichtsbehörde (in der Schweiz der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte, EDÖB; in der EU die Aufsichtsbehörde deines Wohnsitzlandes). Anfragen kannst du an <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a> senden. Bei Fragen zu deinen Protokollen gib bitte deine Tester-ID an.</p>
   <h2>10. Änderungen</h2>
-  <p>Diese Erklärung kann sich mit neuen Versionen ändern; das Datum der letzten Änderung steht hier: 06.11.2026.</p>
+  <p>Diese Erklärung kann sich mit neuen Versionen ändern. Zuletzt aktualisiert am <time datetime="2026-12-20">20. Dezember 2026</time>.</p>
 </article>
 
 <article lang="en">
   <h1>Privacy Policy – Castellum: Rome Tower Defense</h1>
   <h2>1. Controller</h2>
-  <p>Matthias Rudin (private individual), Switzerland, email: matthias.rudin@live.com. (Whether a legal notice is also needed is the controller's decision.)</p>
+  <p>Matthias Rudin (private individual), Switzerland · <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a></p>
   <h2>2. What this is about</h2>
-  <p>"Castellum: Rome Tower Defense" is a single-player game. The beta is distributed through TestFlight (Apple) and the closed test on Google Play (open for anyone to join). The game contains <strong>no advertising, no tracking, no third-party analytics software and no user account</strong>. It requests no permissions (camera, microphone, location, contacts, photos).</p>
-  <h2>3. Data that stays on your device</h2>
-  <p>Your save game, settings and, if you switch "Test log" on, logs of your mission attempts are stored only locally in the app. Without your further consent (section 4) they do not leave the device.</p>
+  <p>“Castellum: Rome Tower Defense” is a single-player game. Apple distributes the iPhone beta through TestFlight. The invitation still lists the game as “Limes: Rome Tower Defense”. An Android version is planned. The game has <strong>no advertising, tracking or third-party analytics</strong>. You do not need a game account. The game does not request access to your camera, microphone, location, contacts or photos.</p>
+  <h2>3. Local storage</h2>
+  <p>The game stores your progress and settings on your device. If you turn on “Test log” in Options, it also records your mission attempts there. You can record logs without sharing them. Section 6 explains how TestFlight handles data separately.</p>
   <h2>4. Test logs sent to the developer (only with consent)</h2>
-  <p>Only if you switch <strong>both</strong> "Test log" and "Send logs to the developer" on in the options:</p>
+  <p>The game sends logs only if you enable <strong>both</strong> switches in Options. Turn on “Test log” first, then “Send logs to the developer”. This also shares any previously recorded logs that have yet to be sent.</p>
   <ul>
-    <li><strong>What:</strong> one log file per mission attempt: mission, difficulty, outcome (victory, defeat, abandoned), waves, gold curve, play time, towers built with their map position, your in-game actions with time (e.g. build, upgrade, start wave, pause). Plus your <strong>tester ID</strong> (16 random characters, generated once per device, not linked to a name, Apple ID or device identifier) and, <strong>optionally</strong>, a <strong>nickname</strong> you choose (up to 16 characters). No device data, no location, no advertising ID, no contacts.</li>
-    <li><strong>Where to:</strong> to a server of the developer at Cloudflare (Cloudflare Worker, Cloudflare R2 storage). Logs already recorded are sent when you switch the option on.</li>
-    <li><strong>Why:</strong> to improve game balance and mission difficulty (analysis by the developer). No disclosure to third parties, no profiling beyond the game.</li>
+    <li>Each mission log records the platform (such as iOS), game version or build identifier, campaign, mission, difficulty, outcome, enemy waves, gold balance over time, play time, tower positions on the map and the timing of actions such as building, upgrading and pausing. Logs contain no location data, advertising ID or contacts.</li>
+    <li>When you first enable sharing, the game generates a random 16-character <strong>tester ID</strong>. I store your logs under this ID. It is independent of your Apple Account and device identifier.</li>
+    <li>The optional nickname or email field accepts up to <strong>100 characters</strong>. The game includes your entry in logs it records while the field is filled in. An email address or recognisable nickname may identify you. You can leave the field blank.</li>
+    <li>The game sends logs through a Cloudflare Worker to my storage on Cloudflare R2. Section 5 explains how Cloudflare processes this data.</li>
+    <li>I analyse the logs to improve game balance and mission difficulty. I do not build profiles outside the game or share logs beyond the processing described here.</li>
     <li><strong>Legal basis:</strong> your consent (Art. 6(1)(a) GDPR / Art. 31(1) Swiss FADP).</li>
-    <li><strong>Withdrawal:</strong> switch the option off; sending stops at once for future logs. Logs already sent remain until deleted (below).</li>
-    <li><strong>Deletion:</strong> email matthias.rudin@live.com and give your <strong>tester ID</strong> (shown in the options under "Test log"). I delete all logs with that ID within 30 days. Without a deletion request logs are kept until three months after the end of the beta and then deleted. Deletion is done by hand in the storage (the server does not delete by itself).</li>
-    <li><strong>Note on the tester ID:</strong> because the ID is random and linked to no name, I can assign a log to a person only if they tell me their ID or their nickname reveals their identity. Do not choose a nickname that identifies you if you do not want that.</li>
+    <li>You can withdraw consent at any time by turning off “Send logs to the developer”. The game will start no further uploads. Logs already sent remain in storage until deleted.</li>
+    <li>To request deletion, email <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a> with your <strong>tester ID</strong>, shown under “Test log” in Options. I delete all logs with that ID within 30 days. Otherwise I manually delete the logs three months after the beta ends.</li>
   </ul>
   <h2>5. What Cloudflare processes on the server side</h2>
   <p>Sending runs through Cloudflare (Cloudflare, Inc., USA, with affiliates in the EU/UK). The developer operates <strong>no own network infrastructure</strong> for this. According to Cloudflare's documentation and privacy notices (retrieved 03 Nov 2026):</p>
@@ -114,21 +115,20 @@ footer a { color: var(--parchment-dim); }
     <li><strong>Transfers to third countries:</strong> Cloudflare relies for transfers from the EEA, Switzerland and the UK to the US on its Data Privacy Framework certifications and, if those lapse, on standard contractual clauses (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>; <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Customer DPA</a>, clause 6.2). The data processing agreement (DPA) is part of the contract with Cloudflare under section 6.1 of the <a href="https://www.cloudflare.com/terms/">Self-Serve Subscription Agreement</a>.</li>
     <li>Cloudflare also processes its own traffic data on its own responsibility under the Cloudflare Privacy Policy.</li>
   </ul>
-  <h2>6. TestFlight and Google Play</h2>
+  <h2>6. TestFlight and feedback</h2>
   <ul>
-    <li><strong>TestFlight/App Store Connect (Apple):</strong> for distribution Apple processes data such as Apple ID or email, device and installation data, usage and crash reports under its own privacy policy (apple.com/legal/privacy). Crash reports you share with Apple can be seen by the developer. The developer sees tester name, email, test time, device model, operating system and session/crash counts, depending on your settings.</li>
-    <li><strong>Google Play (closed test):</strong> Google processes account, device and installation data under Google's privacy policy; the developer sees aggregated statistics and crash reports (ANR/crashes) in the Play Console if you allow sharing in Android. Feedback to the developer through Play is optional.</li>
-    <li><strong>Google group "limes-beta" (Android):</strong> to be admitted to the test you join the Google group limes-beta (Google Groups, Google LLC). As group owner the developer sees your email address and the name of your Google account and uses them only to admit you to the test. If you leave the group, your address is removed from the member list and your access to the test ends.</li>
-    <li>Feedback by email to matthias.rudin@live.com processes your email address and message until the request is settled.</li>
+    <li>When you use TestFlight, Apple automatically collects usage data and crash reports and shares them with me. This can include your device model, operating system, installs and sessions. This happens independently of the game’s test log settings.</li>
+    <li>If you join only through the public link, your name and email address are hidden from me in the TestFlight tester list. Apple forwards any feedback you submit through TestFlight to me. See Apple’s <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight &amp; Privacy</a> for details.</li>
+    <li>If you email me directly, I process your email address and message until I have dealt with your request.</li>
   </ul>
   <h2>7. What does not happen</h2>
   <p>No advertising, no advertising ID, no tracking, no linking with other apps or websites, no sharing of data for advertising purposes, no sale. The beta app contains no payments.</p>
   <h2>8. Children</h2>
   <p>The game is not aimed at children under 13; test logs should only be sent with a parent's or guardian's consent.</p>
   <h2>9. Your rights</h2>
-  <p>Access, rectification, erasure, restriction, objection and data portability; withdrawal of consent with effect for the future; complaint to a supervisory authority (in Switzerland the Federal Data Protection and Information Commissioner, FDPIC; in the EU the authority of your country of residence). Send requests to matthias.rudin@live.com with your tester ID, otherwise I cannot assign logs.</p>
+  <p>Access, rectification, erasure, restriction, objection and data portability; withdrawal of consent with effect for the future; complaint to a supervisory authority (in Switzerland the Federal Data Protection and Information Commissioner, FDPIC; in the EU the authority of your country of residence). Send requests to <a href="mailto:matthias.rudin@live.com">matthias.rudin@live.com</a>. Please include your tester ID for requests about logs.</p>
   <h2>10. Changes</h2>
-  <p>This policy can change with new versions; date of the last change: 6 November 2026.</p>
+  <p>This policy may change with new releases. Last updated on <time datetime="2026-12-20">20 December 2026</time>.</p>
 </article>
 </main>
 
@@ -138,7 +138,13 @@ footer a { color: var(--parchment-dim); }
 
 <script>
   const root = document.documentElement, btn = document.getElementById("lang");
-  function setLang(l) { root.lang = l; btn.textContent = l === "de" ? "EN" : "DE"; }
+  function setLang(l) {
+    root.lang = l === "en" ? "en" : "de";
+    btn.textContent = root.lang === "de" ? "EN" : "DE";
+    document.querySelectorAll('nav a.brand, footer a').forEach(link => {
+      link.href = root.lang === "de" ? "./?lang=de" : "en/";
+    });
+  }
   setLang(new URLSearchParams(location.search).get("lang") || (navigator.language.startsWith("de") ? "de" : "en"));
   btn.onclick = () => setLang(root.lang === "de" ? "en" : "de");
 </script>

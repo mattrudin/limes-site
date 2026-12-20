@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castellum: Rome Tower Defense – Römer-Strategiespiel für iPhone &amp; Android</title>
-<meta name="description" content="Castellum: Rome Tower Defense ist ein 3D-Tower-Defense am römischen Limes für iPhone und Android. Jetzt die Germania-Beta testen.">
+<title>Castellum: Rome Tower Defense – Römische Strategie für iPhone</title>
+<meta name="description" content="Baue Türme, führe Legionäre und verteidige den Limes in Castellum, einem 3D-Tower-Defense-Spiel für iPhone. Teste alle 15 Germania-Missionen kostenlos.">
 <meta name="google-site-verification" content="b3Cb6cH3NlNG7FaV2SI8YvleHDIZ2CE3mqio56bowBI">
 <link rel="canonical" href="https://www.castellum-game.com/">
 <link rel="alternate" hreflang="de" href="https://www.castellum-game.com/">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.castellum-game.com/">
 <meta property="og:title" content="Castellum: Rome Tower Defense">
-<meta property="og:description" content="Halte die Grenze Roms vom Rhein bis in den Teutoburger Wald. Jetzt die Beta testen.">
+<meta property="og:description" content="Halte die Grenze Roms. Spiele alle 15 Germania-Missionen in der kostenlosen iPhone-Beta.">
 <meta property="og:image" content="https://www.castellum-game.com/media/og-image.jpg?v=ae937870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,8 +26,8 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "VideoGame",
  "name": "Castellum: Rome Tower Defense", "url": "https://www.castellum-game.com/", "image": "https://www.castellum-game.com/media/og-image.jpg?v=ae937870",
- "description": "3D-Tower-Defense am römischen Limes für iPhone und Android, Kampagne Germania mit 15 Missionen.",
- "genre": ["Tower Defense", "Strategy"], "gamePlatform": ["iOS", "Android"], "operatingSystem": "iOS, Android",
+ "description": "Baue Türme, führe Legionäre und verteidige den Limes in Castellum, einem 3D-Tower-Defense-Spiel für iPhone. Teste alle 15 Germania-Missionen kostenlos.",
+ "genre": ["Tower Defense", "Strategy"], "gamePlatform": ["iOS"], "operatingSystem": "iOS",
  "applicationCategory": "GameApplication", "inLanguage": ["de", "en"], "playMode": "SinglePlayer",
  "author": {"@type": "Person", "name": "Matthias Rudin"},
  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
@@ -151,7 +151,7 @@ nav b { font-weight: 700; letter-spacing: .3em; }
 /* Beta */
 .beta { background: var(--parchment); color: var(--ink); }
 .beta .lead, .beta p { color: #4a3b2e; }
-.beta h2 { color: var(--red); }
+.beta h2, .steps a { color: var(--red); }
 .steps { display: grid; gap: 24px; grid-template-columns: 1fr; margin: 2.5rem 0; counter-reset: s; }
 @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
 .steps li { list-style: none; counter-increment: s; }
@@ -189,21 +189,20 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
     <div>
       <h1 class="wordmark"><img src="media/wordmark.webp?v=37274708" alt="Castellum: Rome Tower Defense" width="1448" height="400"></h1>
       <p class="lead">
-        <span lang="de">Germanien, am Rand des Reiches. Baue Türme, halte das Kastell und führe deine Legion vom Rhein bis tief in den Teutoburger Wald. Ein Tower-Defense-Spiel, in dem Gelände, Wetter und Wasser mitspielen.</span>
-        <span lang="en">Germania, at the edge of the empire. Raise towers, hold the fort and lead your legion from the Rhine deep into the Teutoburg Forest. A tower defense game where terrain, weather and water matter.</span>
+        <span lang="de">Halte die Grenze Roms. Errichte Wachtürme, führe deine Legionäre und schicke Späher in den Nebel. In 15 Missionen ziehst du vom Rhein bis tief in den Teutoburger Wald.</span>
+        <span lang="en">Hold Rome’s frontier. Raise watchtowers, command your legionaries and send scouts into the fog. Fight your way from the Rhine to the heart of the Teutoburg Forest in 15 missions.</span>
       </p>
       <div class="ctas">
-        <!-- Platzhalter: TestFlight-Link aus AP 3 / AP 8 -->
         <a class="btn" href="#beta">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.4 1-4.3 2.6-1.8 3.2-.5 7.9 1.3 10.5.9 1.3 1.9 2.7 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
           <span lang="de">Beta für iPhone</span><span lang="en">iPhone beta</span>
         </a>
         <span class="btn ghost off" aria-disabled="true">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11.2 6.4 8.8-8.8zm3.8-3.8 2.9 1.7c.8.5.8 1.6 0 2l-2.9 1.7-2.6-2.7 2.6-2.7zM6.1 2.1l11.2 6.4-2.4 2.4-8.8-8.8z"/></svg>
-          <span lang="de">Android-Beta kommt noch</span><span lang="en">Android beta coming soon</span>
+          <span lang="de">Android geplant</span><span lang="en">Android planned</span>
         </span>
       </div>
-      <p class="fine"><span lang="de">Kostenlos · Beta für alle offen · Deutsch &amp; Englisch</span><span lang="en">Free · Beta open to everyone · English &amp; German</span></p>
+      <p class="fine"><span lang="de">Kostenlose Beta · Deutsch &amp; Englisch</span><span lang="en">Free beta · English &amp; German</span></p>
     </div>
     <div class="phone">
       <video src="media/web_15_haeuptling.mp4?v=b63131ef" poster="media/web_15_haeuptling.webp?v=3ada3485" preload="auto" muted loop playsinline aria-label="Spielszene: die Kriegerschar des Häuptlings stürmt auf die Legion zu"></video>
@@ -218,18 +217,18 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
     <div class="act-list">
       <article class="act" style="background-image:url(media/01-wachturm-morgennebel.webp)">
         <span class="num">I</span>
-        <h3><span lang="de">Die Grenze</span><span lang="en">The Frontier</span></h3>
-        <p><span lang="de">Wachtürme im Morgennebel und ein Kastell aus Holz. Die ersten Stämme prüfen, wie fest Rom wirklich steht.</span><span lang="en">Watchtowers in the morning mist and a timber fort. The first tribes test how firmly Rome really stands.</span></p>
+        <h3><span lang="de">Der Limes</span><span lang="en">The Roman Frontier</span></h3>
+        <p><span lang="de">Im Morgennebel tauchen die ersten Krieger auf. Besetze die Wachtürme und lass deine Bautrupps Palisaden vor dem Kastell errichten.</span><span lang="en">Warriors emerge from the morning mist. Man the watchtowers and order your crews to build a palisade outside the fort.</span></p>
       </article>
       <article class="act" style="background-image:url(media/04-flussuebergang.webp)">
         <span class="num">II</span>
         <h3><span lang="de">Der Rhein</span><span lang="en">The Rhine</span></h3>
-        <p><span lang="de">Furten, brennende Brücken, ein Nachschubkonvoi. Und ein Fluss, der steigt, bis er die eigenen Türme mitreisst.</span><span lang="en">Fords, burning bridges, a supply convoy. And a river that rises until it sweeps your own towers away.</span></p>
+        <p><span lang="de">Sichere die Furten und bring die Nachschubwagen zum Kastell. Wenn der Rhein steigt, geraten deine Türme am Ufer in Gefahr.</span><span lang="en">Guard the fords and get the supply wagons to the fort. As the Rhine rises, your riverside towers are the first to go.</span></p>
       </article>
       <article class="act" style="background-image:url(media/07-herbstlicher-grenzwald.webp)">
         <span class="num">III</span>
         <h3><span lang="de">Teutoburger Wald</span><span lang="en">Teutoburg Forest</span></h3>
-        <p><span lang="de">Nebel, Hinterhalte, kaum Vorräte. Im Wald zählt jede Stellung, und am Ende wartet das Lager des Häuptlings.</span><span lang="en">Fog, ambushes, dwindling supplies. In the forest every position counts, and at the end lies the chieftain's camp.</span></p>
+        <p><span lang="de">Verteidige das Nachtlager und sichere den Rückzug deiner Legion. Im letzten Gefecht stellst du dich dem Häuptling und seinen Kriegern.</span><span lang="en">Defend the camp through the night and cover your legion’s retreat. In the final battle, face the chieftain and his warriors.</span></p>
       </article>
     </div>
   </div>
@@ -238,24 +237,24 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
 <section class="features">
   <div class="wrap">
     <span class="eyebrow"><span lang="de">Was Castellum anders macht</span><span lang="en">What makes Castellum different</span></span>
-    <h2><span lang="de">Bau klug. Das Land kämpft mit.</span><span lang="en">Build smart. The land fights back.</span></h2>
+    <h2><span lang="de">Wo hältst du die Stellung?</span><span lang="en">Where will you make your stand?</span></h2>
 
     <div class="feature">
       <div class="duo">
-        <figure><div class="phone"><video data-src="media/web_10_hochwasser.mp4?v=91321339" poster="media/web_10_hochwasser.webp?v=406aaef1" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">X · Hochwasser</span><span lang="en">X · Flood</span></figcaption></figure>
-        <figure><div class="phone"><video data-src="media/web_07_bruecke.mp4?v=fdaa68ab" poster="media/web_07_bruecke.webp?v=2e56a4db" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">VII · Flussübergang</span><span lang="en">VII · River crossing</span></figcaption></figure>
+        <figure><div class="phone"><video data-src="media/web_10_hochwasser.mp4?v=91321339" poster="media/web_10_hochwasser.webp?v=406aaef1" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">X · Hochwasser</span><span lang="en">X · High Water</span></figcaption></figure>
+        <figure><div class="phone"><video data-src="media/web_07_bruecke.mp4?v=fdaa68ab" poster="media/web_07_bruecke.webp?v=2e56a4db" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">VII · Flussübergang</span><span lang="en">VII · River Crossing</span></figcaption></figure>
       </div>
       <div>
         <h3><span lang="de">Der Fluss entscheidet</span><span lang="en">The river decides</span></h3>
-        <p><span lang="de">Die Germanen schlagen Brücken über den Rhein. Schiess sie zusammen, bevor sie stehen. Furten öffnen Wege, Tiefwasser sperrt, und das Hochwasser steigt in Phasen, bis es Bäume entwurzelt und Holztürme mitreisst.</span><span lang="en">The Germanic tribes bridge the Rhine. Bring the bridges down before they stand. Fords open paths, deep water blocks them, and the flood rises in phases until it uproots trees and sweeps timber towers away.</span></p>
+        <p><span lang="de">Die Germanen schlagen eine Brücke über den Rhein. Jeder Treffer deines Onagers unterbricht die Arbeiten. Auch wenn schon Krieger hinübermarschieren, kannst du die Brücke noch zerstören und den kurzen Weg zum Kastell sperren. Bei Hochwasser reisst der Rhein sogar Holztürme mit.</span><span lang="en">Enemy crews are building a bridge across the Rhine. Each hit from your onager stalls construction. Even after warriors start crossing, you can bring the bridge down to cut off their shortcut. When the Rhine floods, it can sweep away entire wooden towers.</span></p>
       </div>
     </div>
 
     <div class="feature">
       <div class="phone"><video data-src="media/zeitraffer_ballista.mp4?v=4b607b24" poster="media/zeitraffer_ballista.webp?v=ebb5f00a" preload="none" muted loop playsinline aria-hidden="true"></video></div>
       <div>
-        <h3><span lang="de">Bau, wo du willst, und rüste auf</span><span lang="en">Build anywhere, then upgrade</span></h3>
-        <p><span lang="de">Keine festen Felder: Du wählst den Platz auf erkundetem Gelände, unebener Boden wird geebnet. Jeder Turm wächst in drei Ausbaustufen, wählt eine Spezialisierung und wird mit der Zeit zum Veteranen.</span><span lang="en">No fixed slots: you pick the spot on scouted ground, uneven terrain gets levelled. Every tower grows through three upgrade tiers, picks a specialisation and becomes a veteran over time.</span></p>
+        <h3><span lang="de">Stärkere Pfeile oder mehr Schüsse?</span><span lang="en">Harder hits or faster shots?</span></h3>
+        <p><span lang="de">Je nach Mission wählst du auf erkundetem Gelände selbst einen geeigneten Bauplatz. Beim Ausbau deines Bogenschützenturms hast du die Wahl. Schwere Pfeile fliegen weiter und treffen härter. Auf einer breiteren Plattform schiessen deine Bogenschützen schneller. Mit genügend Abschüssen wird der Turm zum Veteranen.</span><span lang="en">Choose your own building sites where the terrain and mission allow. Give your archers heavy arrows for harder hits at longer range, or widen the platform so they can fire faster. Towers earn veteran status by taking down enemies.</span></p>
       </div>
     </div>
 
@@ -263,33 +262,33 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
       <div class="phone"><video data-src="media/web_12_nebel.mp4?v=2e8ba9fc" poster="media/web_12_nebel.webp?v=fe6b8fa4" preload="none" muted loop playsinline aria-hidden="true"></video></div>
       <div>
         <h3><span lang="de">Nebel und Hinterhalte</span><span lang="en">Fog and ambushes</span></h3>
-        <p><span lang="de">Deine Türme sehen nur, was in ihrer Reichweite liegt. Dahinter liegt Nebel, und dort sammeln sich die Germanen. Wer blind baut, baut am falschen Ort.</span><span lang="en">Your towers only see what lies within their reach. Beyond it lies the fog, and that is where the tribes gather. Whoever builds blind builds in the wrong place.</span></p>
+        <p><span lang="de">Im Nebel reicht ein Pfeil weiter als der Blick vom Turm. Schick Späher voraus. Sobald sie einen Gegner entdecken, können alle Türme in Schussweite auf ihn feuern. Auch das Kastell und deine Legionäre behalten die Wege im Auge.</span><span lang="en">In dense fog, an arrow can fly farther than an archer can see. Send scouts ahead. Once they spot an enemy, every tower within range can open fire. Your fort and legionaries also help spot approaching troops.</span></p>
       </div>
     </div>
 
     <div class="feature">
       <div class="duo">
         <figure><div class="phone"><video data-src="media/web_08_feuer.mp4?v=77889139" poster="media/web_08_feuer.webp?v=d90532e0" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">VIII · Brandstifter</span><span lang="en">VIII · Arsonists</span></figcaption></figure>
-        <figure><div class="phone"><video data-src="media/web_11_marsch.mp4?v=0d8e6b52" poster="media/web_11_marsch.webp?v=d2f310d4" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">XI · Marsch durch den Wald</span><span lang="en">XI · March through the forest</span></figcaption></figure>
+        <figure><div class="phone"><video data-src="media/web_11_marsch.mp4?v=0d8e6b52" poster="media/web_11_marsch.webp?v=d2f310d4" preload="none" muted loop playsinline aria-hidden="true"></video></div><figcaption><span lang="de">XI · Marsch durch den Wald</span><span lang="en">XI · March Through the Forest</span></figcaption></figure>
       </div>
       <div>
-        <h3><span lang="de">Jede Mission eine eigene Aufgabe</span><span lang="en">Every mission its own challenge</span></h3>
-        <p><span lang="de">Halte das Kastell gegen Brandstifter, führe eine Kolonne durch den nassen Wald, schütze Arbeiter beim Lagerbau. Jede der fünfzehn Missionen stellt eine eigene Frage.</span><span lang="en">Hold the fort against arsonists, lead a column through the rain-soaked forest, guard workers building camp. Each of the fifteen missions asks its own question.</span></p>
+        <h3><span lang="de">Führe deine Legionäre</span><span lang="en">Command your legionaries</span></h3>
+        <p><span lang="de">Brandstifter greifen den Wachturm an. Bring den Boten durch, bevor die nächste Welle das Kastell erreicht. Im Teutoburger Wald führst du die Kolonne selbst. Mindestens sechs Legionäre und ein Wagen müssen das Kastell erreichen.</span><span lang="en">Arsonists attack the watchtower. Get the messenger through before the next wave reaches the fort. In the Teutoburg Forest, you take direct command of the column. At least six legionaries and one wagon must reach the fort.</span></p>
       </div>
     </div>
 
     <div class="more">
       <div>
         <h3><span lang="de">Onager &amp; Speculum</span><span lang="en">Onager &amp; Speculum</span></h3>
-        <p><span lang="de">Schwere Steinwerfer und ein Wachturm, der die nächste Welle vorhersagt.</span><span lang="en">Heavy stone throwers and a watchtower that forecasts the next wave.</span></p>
+        <p><span lang="de">Der Onager schleudert Steine und Brandmunition. Der Signalposten Speculum meldet die nächste Welle an den Zugängen, die er überblickt. Türme in seiner Nähe sehen und schiessen weiter.</span><span lang="en">The onager hurls stones and incendiary rounds. The Speculum is a signal post that reports incoming waves along routes it can see. Nearby towers can see and shoot farther.</span></p>
       </div>
       <div>
         <h3><span lang="de">Wetter und Jahreszeiten</span><span lang="en">Weather and seasons</span></h3>
-        <p><span lang="de">Morgennebel, Herbstlaub, Regen im Wald: Jede Mission hat ihre eigene Stimmung.</span><span lang="en">Morning mist, autumn leaves, rain in the forest: every mission has its own mood.</span></p>
+        <p><span lang="de">Morgens liegt Nebel über dem Limes. Im Herbst zieht deine Legion durch den regennassen Wald. Am Rhein entscheidet die Höhe des Ufers, welche Türme das Hochwasser überstehen.</span><span lang="en">From misty mornings on the frontier to rain in the autumn woods, each mission has its own atmosphere. Along the Rhine, choose ground that will hold when the river rises.</span></p>
       </div>
       <div>
-        <h3><span lang="de">Fürs Hochformat gebaut</span><span lang="en">Built for portrait</span></h3>
-        <p><span lang="de">Das ganze Spiel läuft im Hochformat. Mit dem Tempomenü hältst du jederzeit an, planst in Ruhe und spielst bei Bedarf doppelt so schnell.</span><span lang="en">The whole game runs in portrait. With the speed menu you can pause at any moment, plan in peace and play at double speed when you want to.</span></p>
+        <h3><span lang="de">Dein Spieltempo</span><span lang="en">Set the pace</span></h3>
+        <p><span lang="de">Auf dem iPhone spielst du im Hochformat. Pausiere, um deinen nächsten Zug zu planen, oder spiele mit halbem, normalem oder doppeltem Tempo.</span><span lang="en">Play in portrait on iPhone. Pause to plan your next move, slow the action to half speed or run the battle at double speed.</span></p>
       </div>
     </div>
   </div>
@@ -297,48 +296,48 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
 
 <section class="teaser">
   <div class="wrap">
-    <span class="eyebrow"><span lang="de">In Arbeit</span><span lang="en">In the works</span></span>
+    <span class="eyebrow"><span lang="de">Einblick in die zweite Kampagne</span><span lang="en">Inside the second campaign</span></span>
     <h2>Britannia</h2>
-    <p class="lead"><span lang="de">Landung am Strand, Gezeiten, die Wege öffnen und schliessen, Hügelforts im Nebel. Die nächste Kampagne setzt über den Kanal.</span><span lang="en">Beach landings, tides that open and close the way, hill forts in the mist. The next campaign crosses the Channel.</span></p>
+    <p class="lead"><span lang="de">Setz über den Kanal. In zwölf Missionen führst du deine Legion von der Küste Britanniens bis zum Grenzwall. Bei Ebbe marschierst du über Sandbänke. Mit der Flut kommen die feindlichen Boote.</span><span lang="en">Cross the Channel and lead your legion from the shores of Britannia to the frontier wall in twelve missions. March across exposed sandbanks at low tide. When the tide turns, enemy boats come in with it.</span></p>
   </div>
 </section>
 
 <section class="beta" id="beta">
   <div class="wrap">
     <span class="eyebrow" style="color:var(--red)"><span lang="de">Mach mit</span><span lang="en">Join in</span></span>
-    <h2><span lang="de">Teste die Beta</span><span lang="en">Play the beta</span></h2>
-    <p class="lead"><span lang="de">Die Beta umfasst die ganze Germania-Kampagne. Dein Feedback entscheidet, wie schwer die Grenze zu halten ist.</span><span lang="en">The beta contains the full Germania campaign. Your feedback decides how hard the frontier is to hold.</span></p>
+    <h2><span lang="de">Teste die iPhone-Beta</span><span lang="en">Try the iPhone beta</span></h2>
+    <p class="lead"><span lang="de">Spiele alle 15 Missionen der Kampagne Germania kostenlos und ohne Werbung oder In-App-Käufe. Wo gerät deine Legion ins Wanken? Deine Rückmeldung hilft mir, die Schwierigkeit anzupassen.</span><span lang="en">Play all 15 Germania missions for free, with no ads or in-app purchases. Where does your legion struggle? Your feedback helps me tune the difficulty.</span></p>
     <ol class="steps">
       <li>
         <h3><span lang="de">Installieren</span><span lang="en">Install</span></h3>
-        <p><span lang="de">iPhone über TestFlight. Die Android-Beta ist noch in Entwicklung.</span><span lang="en">iPhone via TestFlight. The Android beta is still in development.</span></p>
+        <p><span lang="de">Lade TestFlight kostenlos aus dem App Store. Nimm die Einladung an und tippe auf «Installieren».</span><span lang="en">Get TestFlight free from the App Store, accept the invitation and tap “Install”.</span></p>
       </li>
       <li>
-        <h3><span lang="de">Spielen</span><span lang="en">Play</span></h3>
-        <p><span lang="de">Fünfzehn Missionen, drei Akte. Keine Werbung, keine Käufe.</span><span lang="en">Fifteen missions, three acts. No ads, no purchases.</span></p>
+        <h3><span lang="de">Üben</span><span lang="en">Practise</span></h3>
+        <p><span lang="de">Im Campus übst du in vier kurzen Einsätzen den Umgang mit Brandmunition, Spähern, Legionären und Fallen.</span><span lang="en">Four short Campus exercises teach you how to use incendiary rounds, scouts, legionaries and traps.</span></p>
       </li>
       <li>
-        <h3><span lang="de">Rückmelden</span><span lang="en">Tell us</span></h3>
-        <p><span lang="de">Per Mail oder mit dem freiwilligen Testprotokoll in den Optionen.</span><span lang="en">By email or with the optional play log in the settings.</span></p>
+        <h3><span lang="de">Feedback geben</span><span lang="en">Send feedback</span></h3>
+        <p><span lang="de">Schreib mir eine <a href="mailto:matthias.rudin@live.com">E-Mail</a> oder aktiviere in den Optionen «Testprotokoll». Zum Senden schaltest du zusätzlich «Protokolle an Entwickler senden» ein.</span><span lang="en"><a href="mailto:matthias.rudin@live.com">Email me</a> or turn on “Test log” in Options. To share your logs, also turn on “Send logs to the developer”.</span></p>
       </li>
     </ol>
     <div class="store-id">
       <img src="media/icon.png?v=2e9dd82c" alt="App-Icon von Castellum: Rome Tower Defense" width="96" height="96">
       <div>
         <strong>Castellum: Rome Tower Defense</strong>
-        <p><span lang="de">Während der Beta findest du die App nicht über die Suche, sondern nur über die Links unten. Sie sieht so aus.</span><span lang="en">During the beta the app does not show up in search, only through the links below. This is what it looks like.</span></p>
+        <p><span lang="de">In der TestFlight-Einladung heisst das Spiel noch «Limes: Rome Tower Defense».</span><span lang="en">The TestFlight invitation still lists the game as “Limes: Rome Tower Defense”.</span></p>
       </div>
-    </div>
-    <div class="platform">
-      <h3>Android</h3>
-      <p><span lang="de">Die Android-Beta kommt noch. Sie ist noch in Entwicklung.</span><span lang="en">The Android beta is coming soon. It is still in development.</span></p>
     </div>
     <div class="platform">
       <h3>iPhone</h3>
       <div class="ctas">
-        <a class="btn" href="https://testflight.apple.com/join/EqYAx2GY"><span lang="de">Beta für iPhone</span><span lang="en">iPhone beta</span></a>
+        <a class="btn" href="https://testflight.apple.com/join/EqYAx2GY"><span lang="de">In TestFlight öffnen</span><span lang="en">Open in TestFlight</span></a>
       </div>
-      <p><span lang="de">Du brauchst die kostenlose App TestFlight aus dem App Store.</span><span lang="en">You need the free TestFlight app from the App Store.</span></p>
+      <p><span lang="de">Öffne die Einladung auf dem iPhone, auf dem du spielen möchtest.</span><span lang="en">Open the invitation on the iPhone you want to play on.</span></p>
+    </div>
+    <div class="platform">
+      <h3>Android</h3>
+      <p><span lang="de">Eine Android-Version ist geplant. Einen Termin für die Beta gibt es noch nicht.</span><span lang="en">An Android version is planned. There’s no date for the beta yet.</span></p>
     </div>
   </div>
 </section>

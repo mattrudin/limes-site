@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castellum: Rome Tower Defense – Roman Strategy for iPhone</title>
-<meta name="description" content="Build towers, command legionaries and defend the Roman frontier in Castellum, a 3D tower defense game for iPhone. Try all 15 Germania missions for free.">
+<title>Castellum: Rome Tower Defense – Game Preview</title>
+<meta name="description" content="Preview Castellum, a tower defense game in development. Explore the 15 missions of the Germania campaign and see the Roman legion in action on the Rhine.">
 <meta name="google-site-verification" content="b3Cb6cH3NlNG7FaV2SI8YvleHDIZ2CE3mqio56bowBI">
 <link rel="canonical" href="https://www.castellum-game.com/en/">
 <link rel="alternate" hreflang="de" href="https://www.castellum-game.com/">
@@ -15,8 +15,8 @@
 <link rel="apple-touch-icon" href="../media/icon.png?v=2e9dd82c">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.castellum-game.com/en/">
-<meta property="og:title" content="Castellum: Rome Tower Defense">
-<meta property="og:description" content="Hold Rome’s frontier. Play all 15 Germania missions in the free iPhone beta.">
+<meta property="og:title" content="Castellum: Rome Tower Defense – Game Preview">
+<meta property="og:description" content="From the Rhine to the Teutoburg Forest. Watch seven scenes from Castellum as the game takes shape.">
 <meta property="og:image" content="https://www.castellum-game.com/media/og-image.jpg?v=ae937870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,11 +27,10 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "VideoGame",
  "name": "Castellum: Rome Tower Defense", "url": "https://www.castellum-game.com/en/", "image": "https://www.castellum-game.com/media/og-image.jpg?v=ae937870",
- "description": "Build towers, command legionaries and defend the Roman frontier in Castellum, a 3D tower defense game for iPhone. Try all 15 Germania missions for free.",
- "genre": ["Tower Defense", "Strategy"], "gamePlatform": ["iOS"], "operatingSystem": "iOS",
+ "description": "Preview Castellum, a tower defense game in development. Explore the 15 missions of the Germania campaign and see the Roman legion in action on the Rhine.",
+ "genre": ["Tower Defense", "Strategy"],
  "applicationCategory": "GameApplication", "inLanguage": ["de", "en"], "playMode": "SinglePlayer",
- "author": {"@type": "Person", "name": "Matthias Rudin"},
- "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
+ "author": {"@type": "Person", "name": "Matthias Rudin"}}
 </script>
 <meta name="theme-color" content="#49010a">
 <style>
@@ -77,16 +76,16 @@ nav b { font-weight: 700; letter-spacing: .3em; }
 /* Hero */
 .hero {
   position: relative; min-height: 100svh; display: flex; align-items: center;
-  background: linear-gradient(180deg, rgba(27,20,16,.35) 0%, rgba(27,20,16,.55) 55%, var(--ink) 100%),
+  background: linear-gradient(180deg, rgba(27,20,16,.35), var(--hero-shade, rgba(27,20,16,.55) 55%), var(--ink)),
               url(../media/02-kastell-abendlicht.webp) center 30% / cover;
   padding: 6rem 16px 3rem;
 }
+@media (max-width: 859px) { .hero { --hero-shade: rgba(27,20,16,.67) 38%; } }
 .hero .wrap { display: grid; gap: 3rem; align-items: center; grid-template-columns: 1fr; width: 100%; }
 @media (min-width: 860px) { .hero .wrap { grid-template-columns: 1.3fr 1fr; } }
 .hero h1 { font-size: clamp(3rem, 13vw, 6.5rem); line-height: .95; letter-spacing: .12em; text-shadow: 0 4px 30px rgba(0,0,0,.6); }
 .hero h1.wordmark img { display: block; width: min(100%, 580px); height: auto; filter: drop-shadow(0 2px 2px rgba(0,0,0,.9)) drop-shadow(0 4px 18px rgba(0,0,0,.55)); }
 .hero p.lead { color: var(--parchment); margin: 1.5rem 0 2rem; text-shadow: 0 2px 12px rgba(0,0,0,.8); }
-.ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
   display: inline-flex; align-items: center; gap: .6em;
   padding: .9em 1.4em; border-radius: 4px; text-decoration: none; font-size: .95rem; font-weight: 700;
@@ -94,9 +93,10 @@ nav b { font-weight: 700; letter-spacing: .3em; }
   box-shadow: 0 6px 20px rgba(0,0,0,.4); transition: background .2s, transform .2s;
 }
 .btn:hover { background: var(--red-hi); transform: translateY(-2px); }
-.btn.ghost { background: rgba(27,20,16,.6); border-color: var(--parchment-dim); }
-.btn svg { width: 1.2em; height: 1.2em; fill: currentColor; }
-.fine { margin-top: 1rem; font-size: 1rem; color: var(--parchment-dim); }
+.btn svg { width: 1.2em; height: 1.2em; }
+.fine { margin-top: 1rem; font-size: 1.1rem; color: var(--parchment-dim); text-wrap: pretty; }
+.hero .fine { color: var(--parchment); text-shadow: 0 1px 5px var(--ink); }
+.hero .fine a { color: inherit; text-underline-offset: .2em; }
 
 /* Telefonrahmen für Spielclips */
 .phone {
@@ -149,25 +149,24 @@ nav b { font-weight: 700; letter-spacing: .3em; }
 }
 .teaser .lead { margin: 0 auto; }
 
-/* Beta */
-.beta { background: var(--parchment); color: var(--ink); }
-.beta .lead, .beta p { color: #4a3b2e; }
-.beta h2, .steps a { color: var(--red); }
-.steps { display: grid; gap: 24px; grid-template-columns: 1fr; margin: 2.5rem 0; counter-reset: s; }
-@media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
-.steps li { list-style: none; counter-increment: s; }
-.steps li::before { content: counter(s, upper-roman); display: block; font: 700 2rem Cinzel, serif; color: var(--red); }
-.steps h3 { color: var(--ink); }
-.store-id { display: flex; align-items: center; gap: 20px; margin-bottom: 2rem; }
-.store-id img { border-radius: 22%; box-shadow: 0 8px 24px rgba(27,20,16,.35); flex: none; }
-.store-id strong { font: 700 1.15rem Cinzel, serif; letter-spacing: .04em; }
-.store-id p { margin-top: .2em; font-size: 1.1rem; }
-.platform { margin-top: 2rem; }
-.platform h3 { color: var(--ink); margin-bottom: .8rem; }
-.platform p { margin-top: .8rem; font-size: 1.05rem; }
-.btn.off { opacity: .55; cursor: default; box-shadow: none; }
-.btn.off:hover { background: var(--red); transform: none; }
-.btn.ghost.off:hover { background: rgba(27,20,16,.6); }
+/* Entwicklungsstand */
+.development { background: var(--parchment); color: var(--ink); }
+.development .wrap { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 860px) {
+  .development .wrap { grid-template-columns: 3fr 2fr; gap: 5vw; }
+}
+.development h2 { color: var(--red); text-wrap: balance; }
+.development .eyebrow { color: var(--red); }
+.development p { color: #4a3b2e; max-width: 35em; }
+.development p + p { margin-top: 1em; }
+.platforms { border-top: 2px solid var(--red); }
+.platforms div {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+  gap: .2rem 1rem; padding: 1rem 0; border-bottom: 1px solid #b4a182;
+}
+.platforms dt { font: 700 1rem Cinzel, serif; letter-spacing: .04em; }
+.platforms dd { color: #4a3b2e; }
+
 .brand { display: flex; align-items: center; gap: 10px; }
 .brand img { border-radius: 22%; }
 
@@ -193,17 +192,11 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
         
         <span lang="en">Hold Rome’s frontier. Raise watchtowers, command your legionaries and send scouts into the fog. Fight your way from the Rhine to the heart of the Teutoburg Forest in 15 missions.</span>
       </p>
-      <div class="ctas">
-        <a class="btn" href="#beta">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.4 1-4.3 2.6-1.8 3.2-.5 7.9 1.3 10.5.9 1.3 1.9 2.7 3.2 2.6 1.3-.1 1.8-.8 3.4-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1.1-2.8-4.2zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
-          <span lang="en">iPhone beta</span>
-        </a>
-        <span class="btn ghost off" aria-disabled="true">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11.3 11.3 2.4 2.4-11.2 6.4 8.8-8.8zm3.8-3.8 2.9 1.7c.8.5.8 1.6 0 2l-2.9 1.7-2.6-2.7 2.6-2.7zM6.1 2.1l11.2 6.4-2.4 2.4-8.8-8.8z"/></svg>
-          <span lang="en">Android planned</span>
-        </span>
-      </div>
-      <p class="fine"><span lang="en">Free beta · English &amp; German</span></p>
+      <a class="btn" href="#germania">
+        <span lang="en">Explore the game</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+      </a>
+      <p class="fine"><a href="#development"><span lang="en">In development</span></a> · <span lang="en">Planned for iPhone and Android</span></p>
     </div>
     <div class="phone">
       <video src="../media/web_15_haeuptling.mp4?v=b63131ef" poster="../media/web_15_haeuptling.webp?v=3ada3485" preload="auto" muted loop playsinline aria-label="Gameplay: the chieftain's warband charges the legion"></video>
@@ -211,7 +204,7 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
   </div>
 </header>
 
-<section class="acts">
+<section class="acts" id="germania">
   <div class="wrap">
     <span class="eyebrow"><span lang="en">Germania campaign · 15 missions</span></span>
     <h2><span lang="en">Three acts at the edge of the empire</span></h2>
@@ -239,6 +232,7 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
   <div class="wrap">
     <span class="eyebrow"><span lang="en">What makes Castellum different</span></span>
     <h2><span lang="en">Where will you make your stand?</span></h2>
+    <p class="fine"><span lang="en">These clips show gameplay from the current development build. The game may change before release.</span></p>
 
     <div class="feature">
       <div class="duo">
@@ -303,42 +297,19 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
   </div>
 </section>
 
-<section class="beta" id="beta">
+<section class="development" id="development">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--red)"><span lang="en">Join in</span></span>
-    <h2><span lang="en">Try the iPhone beta</span></h2>
-    <p class="lead"><span lang="en">Play all 15 Germania missions for free, with no ads or in-app purchases. Where does your legion struggle? Your feedback helps me tune the difficulty.</span></p>
-    <ol class="steps">
-      <li>
-        <h3><span lang="en">Install</span></h3>
-        <p><span lang="en">Get TestFlight free from the App Store, accept the invitation and tap “Install”.</span></p>
-      </li>
-      <li>
-        <h3><span lang="en">Practise</span></h3>
-        <p><span lang="en">Four short Campus exercises teach you how to use incendiary rounds, scouts, legionaries and traps.</span></p>
-      </li>
-      <li>
-        <h3><span lang="en">Send feedback</span></h3>
-        <p><span lang="en"><a href="mailto:matthias.rudin@live.com">Email me</a> or turn on “Test log” in Options. To share your logs, also turn on “Send logs to the developer”.</span></p>
-      </li>
-    </ol>
-    <div class="store-id">
-      <img src="../media/icon.png?v=2e9dd82c" alt="App icon of Castellum: Rome Tower Defense" width="96" height="96">
-      <div>
-        <strong>Castellum: Rome Tower Defense</strong>
-      </div>
+    <div>
+      <span class="eyebrow"><span lang="en">Development update</span></span>
+      <h2><span lang="en">Rome wasn’t built in a day.</span></h2>
+      <p><span lang="en">We’re tuning mission difficulty, refining the controls and working to keep even the largest battles running smoothly.</span></p>
+      <p><span lang="en">The version shown here isn’t available to the public yet. When the next public beta opens, you’ll find details here on how to join.</span></p>
     </div>
-    <div class="platform">
-      <h3>iPhone</h3>
-      <div class="ctas">
-        <a class="btn" href="https://testflight.apple.com/join/EqYAx2GY"><span lang="en">Open in TestFlight</span></a>
-      </div>
-      <p><span lang="en">Open the invitation on the iPhone you want to play on.</span></p>
-    </div>
-    <div class="platform">
-      <h3>Android</h3>
-      <p><span lang="en">An Android version is planned. There’s no date for the beta yet.</span></p>
-    </div>
+    <dl class="platforms">
+      <div><dt>iPhone</dt><dd><span lang="en">In development</span></dd></div>
+      <div><dt>Android</dt><dd><span lang="en">Planned</span></dd></div>
+      <div><dt><span lang="en">Browser demo</span></dt><dd><span lang="en">In preparation</span></dd></div>
+    </dl>
   </div>
 </section>
 

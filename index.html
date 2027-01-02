@@ -181,7 +181,8 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
 
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 </style>
-<script defer src="videos.js?v=a3dc51df"></script>
+<link rel="stylesheet" href="trailer.css?v=5808818b">
+<script defer src="videos.js?v=de16d44a"></script>
 </head>
 <body>
 
@@ -203,19 +204,37 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>
           <span lang="de">Kostenlose Demo spielen</span><span lang="en">Play the free demo</span>
         </a>
-        <a class="btn secondary" href="#germania">
-          <span lang="de">Spiel entdecken</span><span lang="en">Explore the game</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+        <a class="btn secondary trailer-link" href="media/castellum-trailer-de.mp4?v=29f9924b" aria-controls="trailer" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 6.8v10.4l8-5.2z"/></svg>
+          Trailer ansehen <small>0:48</small>
         </a>
       </div>
       <p class="fine"><span lang="de">5 Missionen · Kostenlos im Browser · DE / EN</span><span lang="en">5 missions · Free in your browser · EN / DE</span><br>
         itch.io · <a href="#development"><span lang="de">WebGPU erforderlich</span><span lang="en">WebGPU required</span></a></p>
+      <a class="explore" href="#germania">
+        <span lang="de">Spiel entdecken</span><span lang="en">Explore the game</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+      </a>
     </div>
     <div class="phone">
       <video src="media/web_05_legion.mp4?v=8c919942" poster="media/web_05_legion.webp?v=8c20fef4" preload="auto" muted loop playsinline aria-label="In Germania V halten zwei Reihen Legionäre die Stellung. Sie werfen ihre Pila und wehren die Angreifer im Nahkampf ab."></video>
     </div>
   </div>
 </header>
+
+<dialog id="trailer" aria-labelledby="trailer-title">
+  <header>
+    <span id="trailer-title">Gameplay-Trailer</span>
+    <button class="close" aria-label="Schliessen" autofocus>×</button>
+  </header>
+  <video controls playsinline preload="none" data-poster="media/castellum-poster.webp?v=90b58fbd" aria-labelledby="trailer-title"></video>
+  <div class="trailer-end" hidden>
+    <img src="media/wordmark.webp?v=37274708" alt="Castellum: Rome Tower Defense" width="1448" height="400">
+    <p>Die Demo enthält die ersten fünf Missionen. Der Trailer zeigt auch spätere Gefechte.</p>
+    <a class="btn" href="https://castellum-game.itch.io/castellum">Kostenlose Demo spielen</a>
+    <button class="replay">Noch einmal ansehen</button>
+  </div>
+</dialog>
 
 <section class="acts" id="germania">
   <div class="wrap">

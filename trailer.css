@@ -1,0 +1,86 @@
+/* Hero and trailer player shared by both languages. */
+.actions .btn { padding-inline: .85em; }
+.actions .trailer-link {
+  color: #f8dfaa;
+  border-color: var(--gold);
+  background: rgba(27,20,16,.72);
+}
+.trailer-link small {
+  border-left: 1px solid #d6a54880;
+  padding-left: .8em;
+  font-variant-numeric: lining-nums;
+}
+.hero .explore {
+  display: inline-flex;
+  align-items: center;
+  gap: .45em;
+  margin-top: 1.25rem;
+  color: var(--parchment);
+  text-decoration: none;
+}
+.explore svg { width: 1em; color: var(--gold); }
+.explore:hover { text-decoration: underline; }
+html:has(#trailer[open]) { overflow: hidden; }
+#trailer {
+  margin: auto;
+  padding: 0;
+  width: min(94vw, 540px);
+  width: min(94vw, 540px, max(300px, 56.25dvh - 40px));
+  max-width: none;
+  max-height: none;
+  border: 1px solid #a47339;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--parchment);
+  overflow: hidden;
+}
+#trailer::backdrop { background: rgba(9,6,4,.92); }
+#trailer header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 1rem;
+  font: 600 .9rem Cinzel, serif;
+  letter-spacing: .06em;
+}
+#trailer button {
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  color: var(--gold);
+  min-height: 44px;
+}
+#trailer button:hover { color: white; }
+#trailer .close { width: 44px; font: 26px/1 sans-serif; }
+#trailer :focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
+#trailer video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: calc(100vh - 72px);
+  max-height: calc(100dvh - 72px);
+  background: #000;
+}
+.trailer-end:not([hidden]) {
+  position: absolute;
+  inset: 44px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: auto;
+  text-align: center;
+  gap: min(1rem, 2dvh);
+  padding: 1rem;
+  background: linear-gradient(#1b14105c, #1b1410eb 62%, var(--ink)),
+              url(media/02-kastell-abendlicht.webp) center / cover;
+}
+.trailer-end img { margin-top: auto; width: 94%; max-height: 23vh; object-fit: contain; height: auto; }
+.trailer-end p { max-width: 30ch; line-height: 1.25; text-wrap: balance; text-shadow: 0 1px 5px #000; }
+.trailer-end .btn { padding-inline: .65em; }
+.trailer-end .replay { margin-bottom: auto; font: 600 1.2rem Cormorant, serif; }
+@media (max-height: 440px) {
+  .trailer-end:not([hidden]) { padding-block: .5rem; }
+  .trailer-end img { max-height: 15vh; }
+  .trailer-end p { font-size: 1rem; }
+  .trailer-end .btn { font-size: .85rem; }
+}

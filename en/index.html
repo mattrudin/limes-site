@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castellum: Rome Tower Defense – Game Preview</title>
-<meta name="description" content="Preview Castellum, a tower defense game in development. Explore the 15 missions of the Germania campaign and see the Roman legion in action on the Rhine.">
+<title>Castellum: Rome Tower Defense – Free browser demo</title>
+<meta name="description" content="Play the first five missions of the Germania campaign for free in your browser. Build watchtowers and command your legionaries in Castellum: Rome Tower Defense.">
 <meta name="google-site-verification" content="b3Cb6cH3NlNG7FaV2SI8YvleHDIZ2CE3mqio56bowBI">
 <link rel="canonical" href="https://www.castellum-game.com/en/">
 <link rel="alternate" hreflang="de" href="https://www.castellum-game.com/">
@@ -15,8 +15,8 @@
 <link rel="apple-touch-icon" href="../media/icon.png?v=2e9dd82c">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.castellum-game.com/en/">
-<meta property="og:title" content="Castellum: Rome Tower Defense – Game Preview">
-<meta property="og:description" content="From the Rhine to the Teutoburg Forest. Watch seven scenes from Castellum as the game takes shape.">
+<meta property="og:title" content="Castellum: Rome Tower Defense – Free browser demo">
+<meta property="og:description" content="Play the first five missions of the Germania campaign for free in your browser. Build watchtowers and command your legionaries in Castellum: Rome Tower Defense.">
 <meta property="og:image" content="https://www.castellum-game.com/media/og-image.jpg?v=ae937870">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "VideoGame",
  "name": "Castellum: Rome Tower Defense", "url": "https://www.castellum-game.com/en/", "image": "https://www.castellum-game.com/media/og-image.jpg?v=ae937870",
- "description": "Preview Castellum, a tower defense game in development. Explore the 15 missions of the Germania campaign and see the Roman legion in action on the Rhine.",
+ "description": "Play the first five missions of the Germania campaign for free in your browser. Build watchtowers and command your legionaries in Castellum: Rome Tower Defense.",
  "genre": ["Tower Defense", "Strategy"],
  "applicationCategory": "GameApplication", "inLanguage": ["de", "en"], "playMode": "SinglePlayer",
  "author": {"@type": "Person", "name": "Matthias Rudin"}}
@@ -86,16 +86,23 @@ nav b { font-weight: 700; letter-spacing: .3em; }
 .hero h1 { font-size: clamp(3rem, 13vw, 6.5rem); line-height: .95; letter-spacing: .12em; text-shadow: 0 4px 30px rgba(0,0,0,.6); }
 .hero h1.wordmark img { display: block; width: min(100%, 580px); height: auto; filter: drop-shadow(0 2px 2px rgba(0,0,0,.9)) drop-shadow(0 4px 18px rgba(0,0,0,.55)); }
 .hero p.lead { color: var(--parchment); margin: 1.5rem 0 2rem; text-shadow: 0 2px 12px rgba(0,0,0,.8); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.actions .btn { flex-grow: 1; }
 .btn {
-  display: inline-flex; align-items: center; gap: .6em;
+  display: inline-flex; align-items: center; justify-content: center; gap: .6em;
   padding: .9em 1.4em; border-radius: 4px; text-decoration: none; font-size: .95rem; font-weight: 700;
   background: var(--red); color: var(--parchment); border: 1px solid var(--red-hi);
   box-shadow: 0 6px 20px rgba(0,0,0,.4); transition: background .2s, transform .2s;
 }
 .btn:hover { background: var(--red-hi); transform: translateY(-2px); }
-.btn svg { width: 1.2em; height: 1.2em; }
+.btn svg { width: 1.2em; height: 1.2em; flex-shrink: 0; }
+.btn.secondary { background: rgba(27,20,16,.45); border-color: var(--parchment-dim); }
+.btn.secondary:hover { background: var(--ink-2); }
+@media (max-width: 560px) {
+  .btn { width: 100%; padding-inline: .7em; font-size: .9rem; }
+}
 .fine { margin-top: 1rem; font-size: 1.1rem; color: var(--parchment-dim); text-wrap: pretty; }
-.hero .fine { color: var(--parchment); text-shadow: 0 1px 5px var(--ink); }
+.hero .fine { font-size: clamp(1rem, 5vw, 1.1rem); color: var(--parchment); text-shadow: 0 1px 5px var(--ink); }
 .hero .fine a { color: inherit; text-underline-offset: .2em; }
 
 /* Telefonrahmen für Spielclips */
@@ -158,7 +165,7 @@ nav b { font-weight: 700; letter-spacing: .3em; }
 .development h2 { color: var(--red); text-wrap: balance; }
 .development .eyebrow { color: var(--red); }
 .development p { color: #4a3b2e; max-width: 35em; }
-.development p + p { margin-top: 1em; }
+.development p + p, .development .btn { margin-top: 1em; }
 .platforms { border-top: 2px solid var(--red); }
 .platforms div {
   display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
@@ -190,13 +197,20 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
       <h1 class="wordmark"><img src="../media/wordmark.webp?v=37274708" alt="Castellum: Rome Tower Defense" width="1448" height="400"></h1>
       <p class="lead">
         
-        <span lang="en">Hold Rome’s frontier. Raise watchtowers, command your legionaries and send scouts into the fog. Fight your way from the Rhine to the heart of the Teutoburg Forest in 15 missions.</span>
+        <span lang="en">Hold Rome’s frontier. Raise watchtowers, command your legionaries and send scouts into the fog.</span>
       </p>
-      <a class="btn" href="#germania">
-        <span lang="en">Explore the game</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
-      </a>
-      <p class="fine"><a href="#development"><span lang="en">In development</span></a> · <span lang="en">Planned for iPhone and Android</span></p>
+      <div class="actions">
+        <a class="btn" href="https://castellum-game.itch.io/castellum">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>
+          <span lang="en">Play the free demo</span>
+        </a>
+        <a class="btn secondary" href="#germania">
+          <span lang="en">Explore the game</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+        </a>
+      </div>
+      <p class="fine"><span lang="en">5 missions · Free in your browser · EN / DE</span><br>
+        itch.io · <a href="#development"><span lang="en">WebGPU required</span></a></p>
     </div>
     <div class="phone">
       <video src="../media/web_15_haeuptling.mp4?v=b63131ef" poster="../media/web_15_haeuptling.webp?v=3ada3485" preload="auto" muted loop playsinline aria-label="Gameplay: the chieftain's warband charges the legion"></video>
@@ -232,7 +246,7 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
   <div class="wrap">
     <span class="eyebrow"><span lang="en">What makes Castellum different</span></span>
     <h2><span lang="en">Where will you make your stand?</span></h2>
-    <p class="fine"><span lang="en">These clips show gameplay from the current development build. The game may change before release.</span></p>
+    <p class="fine"><span lang="en">These clips include later missions from the full game. The demo covers missions I to V.</span></p>
 
     <div class="feature">
       <div class="duo">
@@ -303,12 +317,16 @@ footer a { color: var(--parchment-dim); margin: 0 .6em; }
       <span class="eyebrow"><span lang="en">Development update</span></span>
       <h2><span lang="en">Rome wasn’t built in a day.</span></h2>
       <p><span lang="en">We’re tuning mission difficulty, refining the controls and working to keep even the largest battles running smoothly.</span></p>
-      <p><span lang="en">The version shown here isn’t available to the public yet. When the next public beta opens, you’ll find details here on how to join.</span></p>
+      <p><span lang="en">Play the first five missions of Germania for free on itch.io. You’ll need a browser that supports WebGPU. On desktop, we recommend playing in fullscreen.</span></p>
+      <a class="btn" href="https://castellum-game.itch.io/castellum">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>
+        <span lang="en">Play the free demo</span>
+      </a>
     </div>
     <dl class="platforms">
       <div><dt>iPhone</dt><dd><span lang="en">In development</span></dd></div>
       <div><dt>Android</dt><dd><span lang="en">Planned</span></dd></div>
-      <div><dt><span lang="en">Browser demo</span></dt><dd><span lang="en">In preparation</span></dd></div>
+      <div><dt><span lang="en">Browser demo</span></dt><dd><span lang="en">Available now</span></dd></div>
     </dl>
   </div>
 </section>
